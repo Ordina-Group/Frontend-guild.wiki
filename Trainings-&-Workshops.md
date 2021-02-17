@@ -7,3 +7,4 @@ From the Front-end Guild, here's a small collection of trainings & workshops tha
 | RxJS 101 | Introduction to Reactive Extensions in JS, Observables, Subscriptions, Operators, Functional reactive programming. | Bjorn Schijff, Martin van Dam  |
 | TypeScript 101 | Introduction to TypeScript. Typed Javascript, learning and understanding how TypeScript works under the hood and how you can use it to your advantage. | Martin van Dam, Bjorn Schijff  |
 | React & TypeScript 101 | Creating your first React app with TypeScript. | Martin van Dam |
+| RxJS in Angular patterns | Using RxJS within Angular, learn about common patterns seen often in the wild. | Bjorn Schijff |
