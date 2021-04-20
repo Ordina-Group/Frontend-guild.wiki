@@ -33,7 +33,8 @@
 * 20 rxjs opdrachten/challenges
 
 Overige links:
-[https://careerkarma.com/blog/coding-challenges-for-javascript/](https://careerkarma.com/blog/coding-challenges-for-javascript/)
-[https://www.freecodecamp.org/news/the-8-most-popular-coding-challenge-websites-of-2020/ ](https://www.freecodecamp.org/news/the-8-most-popular-coding-challenge-websites-of-2020/ )
+
+* [https://careerkarma.com/blog/coding-challenges-for-javascript/](https://careerkarma.com/blog/coding-challenges-for-javascript/)
+* [https://www.freecodecamp.org/news/the-8-most-popular-coding-challenge-websites-of-2020/ ](https://www.freecodecamp.org/news/the-8-most-popular-coding-challenge-websites-of-2020/ )
 
 
