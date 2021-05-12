@@ -35,7 +35,8 @@
 7. [https://www.codewars.com/](https://www.codewars.com/)
 
 * Javascript, Typescript oa.
-* inloggen / account aanmaken lukt niet niet, hmm..
+* inloggen / account aanmaken lukte niet niet 1,2,3. Wel nadat ik 1 js challenge had gedaan: linken github account
+* mogelijkheden tot groepen/clans, weekly challenges per mail. solutions kan je aandragen, online discussie zo te zien
 
 
 Overige links:
