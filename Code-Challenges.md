@@ -34,7 +34,7 @@
 
 7. [https://www.codewars.com/](https://www.codewars.com/)
 
-* Javascript oa.
+* Javascript, Typescript oa.
 * inloggen / account aanmaken lukt niet niet, hmm..
 
 
