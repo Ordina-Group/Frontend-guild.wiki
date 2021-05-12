@@ -30,12 +30,13 @@
 
 6. [https://github.com/waterplea/rxjs-challenge](https://github.com/waterplea/rxjs-challenge)
 
+* 20 rxjs opdrachten/challenges
+
 7. [https://www.codewars.com/](https://www.codewars.com/)
 
 * Javascript oa.
 * inloggen / account aanmaken lukt niet niet, hmm..
 
-* 20 rxjs opdrachten/challenges
 
 Overige links:
 
