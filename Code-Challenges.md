@@ -37,6 +37,7 @@
 * Javascript, Typescript oa.
 * inloggen / account aanmaken lukte niet niet 1,2,3. Wel nadat ik 1 js challenge had gedaan: linken github account
 * mogelijkheden tot groepen/clans, weekly challenges per mail. solutions kan je aandragen, online discussie zo te zien
+* zie bijv [https://www.codewars.com/users/mpoelstra/stats](https://www.codewars.com/users/mpoelstra/stats)
 
 
 Overige links:
